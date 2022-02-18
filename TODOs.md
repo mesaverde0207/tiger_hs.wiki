@@ -1,6 +1,3 @@
-TODOs
-=====
-
 ## TODOs for tokenizer
 - type statement
 - if-then-else statement
